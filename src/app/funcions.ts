@@ -10,3 +10,15 @@ export function changeSize(id: any){
 export function countWords(id:any){
   return document.getElementById(id)!.innerHTML.length;
 }
+
+export function mostrarValorsSelect(idSelect: any, idDiv: any): void {
+  const select = document.getElementById(idSelect) as HTMLSelectElement | null;
+  const div = document.getElementById(idDiv);
+
+  if (!select || !div) {
+    return;
+  }
+
+  const valors = Array.from(select.options).map((opcio) => opcio.value);
+  div.textContent = valors.join(', ');
+}
