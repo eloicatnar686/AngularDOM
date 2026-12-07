@@ -10,3 +10,12 @@ export function changeSize(id: any){
 export function countWords(id:any){
   return document.getElementById(id)!.innerHTML.length;
 }
+
+export function llistaValors(){
+  let desplegable= document.getElementById("desplegableEx8")!;
+  let opcions= desplegable.getElementsByTagName("option")!;
+  let div= document.getElementById("resultatEx8")!;
+  for (let i = 0; i < opcions.length; i++) {
+    div.innerHTML += opcions[i].innerHTML + '<br>';
+  }
+}
