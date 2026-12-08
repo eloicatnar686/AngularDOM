@@ -1,0 +1,21 @@
+*{
+  text-align: center;
+}
+
+.main{
+  padding: 10px;
+  border: 5px solid black;
+  border-radius: 20px;
+  background-image: radial-gradient(800px, white, black);
+}
+
+h3{
+  font-family: "DejaVu Math TeX Gyre";
+  color: red;
+}
+
+#text_comp2{
+  color: red;
+  font-size: 20px;
+  font-weight: bold;
+}
